@@ -1,18 +1,23 @@
 # Boston Law Jobs
 
-**48 open roles at 27 employers** · updated December 18, 2026
+**49 open roles at 27 employers** · updated December 18, 2026
 
 Every open legal role in Boston: law firm associates, paralegals, legal assistants and in-house counsel.
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** Morgan and Morgan (8), Greenberg Traurig (5), WilmerHale (3), Morrison Foerster (3), MFS Investment Management (2), DLA Piper (2), Nelson Mullins (2), Gunderson Dettmer (2)
+**Most openings right now:** Morgan and Morgan (8), Greenberg Traurig (5), Gunderson Dettmer (3), WilmerHale (3), Morrison Foerster (3), MFS Investment Management (2), DLA Piper (2), Nelson Mullins (2)
+
+**2 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs).
 
 Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/law/boston?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs).
 
+Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs).
+
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| [MFS Investment Management](https://www.bellavego.com/firms/mfs-investment-management?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Compliance Specialist | Boston | 0-2 yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
+| *Members only* | Boston - Corporate Public Companies Associate (Mid-Level) | Boston | 4+ yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
+| *Members only* | Compliance Specialist | Boston | 0-2 yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Real Estate Paralegal | Boston | 5+ yrs | 2026-12-15 | [Apply](https://www.bellavego.com/jobs/greenberg-traurig-real-estate-paralegal-25e2fa9?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | Analysis Group | Assistant Legal Counsel | Boston | 4+ yrs | 2026-12-15 | [Apply](https://www.bellavego.com/jobs/analysis-group-assistant-legal-counsel-7fe05a2?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Charles River Associates](https://www.bellavego.com/firms/charles-river-associates?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Corporate Counsel (Legal & Contracts) | Boston | 3+ yrs | 2026-12-14 | [Apply](https://www.bellavego.com/jobs/charles-river-associates-corporate-counsel-legal-contracts-b3b7200?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
