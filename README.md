@@ -10,7 +10,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **3 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs).
 
-Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/law/boston?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs).
+**Get your 8 best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law/boston?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs).
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs).
 
@@ -39,14 +39,14 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | MassMutual | 1L Clerk, Summer Clerkship Program - | Boston | 1L | 2026-12-04 | [Apply](https://www.bellavego.com/jobs/massmutual-1l-clerk-summer-clerkship-program-0783fff?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Beacon Hill Staffing Group (via Beacon Hill Staffing)](https://www.bellavego.com/firms/beacon-hill-staffing-group-via-beacon-hill-staffing?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Trust and Estates Legal Professionals | Boston | 0-2 yrs | 2026-12-03 | [Apply](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-trust-and-estates-legal-professionals-7ca0a0e?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [KKR](https://www.bellavego.com/firms/kkr?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Legal - Credit Investing - Associate Paralegal | Boston | 2+ yrs | 2026-12-02 | [Apply](https://www.bellavego.com/jobs/kkr-legal-credit-investing-associate-paralegal-c22ab1b?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
-| Nutter | Real Estate Attorney | Boston | 4+ yrs | 2026-12-02 | [Apply](https://www.bellavego.com/jobs/nutter-real-estate-attorney-49e26d5?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
+| [Nutter](https://www.bellavego.com/firms/nutter?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Real Estate Attorney | Boston | 4+ yrs | 2026-12-02 | [Apply](https://www.bellavego.com/jobs/nutter-real-estate-attorney-49e26d5?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | 2028 Litigation Summer Associate - 2L (class of 2029) - Boston | Boston | 2L | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/greenberg-traurig-2028-litigation-summer-associate-2l-class-of-2029-boston-02f3e99?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | 2028 Transactional Summer Associate - 2L (class of 2029) - Boston | Boston | 2L | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/greenberg-traurig-2028-transactional-summer-associate-2l-class-of-2029-boston-fa98b24?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Fidelity Investments](https://www.bellavego.com/firms/fidelity-investments?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Associate Legal Paralegal/Product Manager | Boston | 10+ yrs | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/fidelity-investments-associate-legal-paralegal-product-manager-3529c1f?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | 2L Summer Associate | Boston | 2L | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/barnes-and-thornburg-2l-summer-associate-9df561c?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Major Lindsey and Africa](https://www.bellavego.com/firms/major-lindsey-and-africa?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Interim Corporate Paralegal | Boston | 5+ yrs | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/major-lindsey-and-africa-interim-corporate-paralegal-1f8adc4?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [WilmerHale](https://www.bellavego.com/firms/wilmerhale?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Corporate Senior Associate (4-5 Years) | Boston | 3+ yrs | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/wilmerhale-corporate-senior-associate-4-5-years-e5d3069?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
-| Nutter | Litigation Associate | Boston | 4+ yrs | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/nutter-litigation-associate-44ef7da?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
+| [Nutter](https://www.bellavego.com/firms/nutter?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Litigation Associate | Boston | 4+ yrs | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/nutter-litigation-associate-44ef7da?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Nelson Mullins](https://www.bellavego.com/firms/nelson-mullins?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Litigation Docketing Specialist | Boston | 5+ yrs | 2026-11-28 | [Apply](https://www.bellavego.com/jobs/nelson-mullins-litigation-docketing-specialist-35606f1?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | ERISA Class Action Attorney | Boston | 0-2 yrs | 2026-11-27 | [Apply](https://www.bellavego.com/jobs/morgan-and-morgan-erisa-class-action-attorney-8462909?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Life Sciences Patent Agent - (2+ years)- Boston | Boston | 2+ yrs | 2026-11-25 | [Apply](https://www.bellavego.com/jobs/greenberg-traurig-life-sciences-patent-agent-2-years-boston-c567ac7?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
@@ -71,8 +71,8 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | Ropes and Gray | Ropes & Gray 2028: 2L Summer Associate Application | Boston | 2L | 2026-11-01 | [Apply](https://www.bellavego.com/jobs/ropes-and-gray-ropes-gray-2028-2l-summer-associate-application-2c31dde?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Quinn Emanuel](https://www.bellavego.com/firms/quinn-emanuel/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | 2028 Boston Summer Associate | Boston | 2L | 2026-11-01 | [Apply](https://www.bellavego.com/jobs/quinn-emanuel-2028-boston-summer-associate-3abab50?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Proskauer](https://www.bellavego.com/firms/proskauer/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Proskauer Boston 2028 Summer Associate | Boston | 2L | 2026-11-01 | [Apply](https://www.bellavego.com/jobs/proskauer-proskauer-boston-2028-summer-associate-2528366?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
-| Wolf Greenfield | 2027/2028 1L Fellowship Program | Boston | 1L | 2026-11-01 | [Apply](https://www.bellavego.com/jobs/wolf-greenfield-2027-2028-1l-fellowship-program-f32a437?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
-| Wolf Greenfield | 2028 2L Summer Associate Program | Boston | 2L | 2026-11-01 | [Apply](https://www.bellavego.com/jobs/wolf-greenfield-2028-2l-summer-associate-program-cb4d777?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
+| [Wolf Greenfield](https://www.bellavego.com/firms/wolf-greenfield?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | 2027/2028 1L Fellowship Program | Boston | 1L | 2026-11-01 | [Apply](https://www.bellavego.com/jobs/wolf-greenfield-2027-2028-1l-fellowship-program-f32a437?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
+| [Wolf Greenfield](https://www.bellavego.com/firms/wolf-greenfield?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | 2028 2L Summer Associate Program | Boston | 2L | 2026-11-01 | [Apply](https://www.bellavego.com/jobs/wolf-greenfield-2028-2l-summer-associate-program-cb4d777?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Case Assistant | Boston | 2027 FT Grad | 2026-10-19 | [Apply](https://www.bellavego.com/jobs/gordon-rees-case-assistant-b29ddd2?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Legal Secretary | Boston | 2027 FT Grad | 2026-10-19 | [Apply](https://www.bellavego.com/jobs/gordon-rees-legal-secretary-1b47009?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Morrison Foerster](https://www.bellavego.com/firms/morrison-foerster/1l-summer?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | 2027 1L + 2028 2L Keith Wetmore Fellowship for Excellence, Diversity, and Inclusion - Bost | Boston | 1L | 2026-10-01 | [Apply](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-keith-wetmore-fellowship-for-excellence-diversity-and-cbc481f?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
@@ -81,7 +81,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked daily.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
@@ -122,6 +122,12 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 - [Los Angeles Law Jobs](../../../los-angeles-law-jobs)
 - [Miami Law Jobs](../../../miami-law-jobs)
 - [San Francisco Finance Jobs](../../../san-francisco-finance-jobs)
+- [Summer 2028 Investment Banking Internships](../../../summer-2028-investment-banking-internships)
+- [Summer 2028 Finance Internships in New York](../../../summer-2028-finance-internships-nyc)
+- [Summer 2028 Finance Internships in Chicago](../../../summer-2028-finance-internships-chicago)
+- [Summer 2028 Finance Internships in California](../../../summer-2028-finance-internships-california)
+- [Venture Capital Jobs](../../../venture-capital-jobs)
+- [Restructuring and Distressed Jobs](../../../restructuring-distressed-jobs)
 
 ---
 Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs). Spotted a wrong tag? Open an issue.
