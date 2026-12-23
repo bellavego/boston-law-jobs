@@ -1,6 +1,6 @@
 # Boston Law Jobs
 
-**58 open roles at 31 employers** · updated December 22, 2026
+**58 open roles at 31 employers** · updated December 23, 2026
 
 Every open legal role in Boston: law firm associates, paralegals, legal assistants and in-house counsel.
 
