@@ -10,7 +10,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **6 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs).
 
-**Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law/boston?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs).
+**Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs).
 
@@ -28,12 +28,12 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| *Members only* | Legal Specialist | Boston | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
-| *Members only* | 1L Clerk, Summer Clerkship Program | Boston | 1L | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
-| *Members only* | Sr. Investment Compliance Analyst | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
-| *Members only* | Corporate Paralegal (Boston) | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
-| *Members only* | Real Estate Associate Attorney | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
-| *Members only* | Bankruptcy & Corporate Restructuring Associate Attorney | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
+| *Members only* | Legal Specialist | Boston | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
+| *Members only* | 1L Clerk, Summer Clerkship Program | Boston | 1L | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=1l-summer/law-student-programs&utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
+| *Members only* | Sr. Investment Compliance Analyst | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=compliance-privacy&utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
+| *Members only* | Corporate Paralegal (Boston) | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
+| *Members only* | Real Estate Associate Attorney | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=real-estate-law&utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
+| *Members only* | Bankruptcy & Corporate Restructuring Associate Attorney | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=restructuring-bankruptcy&utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [SDL Search Partners](https://www.bellavego.com/firms/sdl-search-partners?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Compliance Manager | Boston | 5+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/sdl-search-partners-compliance-manager-e086574?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Gunderson Dettmer](https://www.bellavego.com/firms/gunderson-dettmer?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | Boston - Corporate Public Companies Associate (Mid-Level) | Boston | 4+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/gunderson-dettmer-boston-corporate-public-companies-associate-mid-level-64cecd0?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
 | [Sedgwick](https://www.bellavego.com/firms/sedgwick?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) | RN Field Case Manager | Boston | 5+ yrs | 2026-12-16 | [Apply](https://www.bellavego.com/jobs/sedgwick-rn-field-case-manager-332a604?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs) |
