@@ -2,9 +2,14 @@
 
 Legal roles in Boston: law firm associates, paralegals, legal assistants and in-house counsel.
 
-**66 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law/boston?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-search).
+**66 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law/boston?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-search).
 
-Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
+Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
+
+**Closing in the next 14 days (1 job)**
+
+- **Jan 7** · [Legal Intern](https://www.bellavego.com/jobs/masshousing-legal-intern-76d0c92?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-closing) · MassHousing · Boston, MA
+- [More closing dates](#more-closing-dates)
 
 **Newest free jobs**
 
@@ -20,11 +25,11 @@ Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (2)](#ne
 
 **69 open postings from 40 employers on our board** (68 different jobs; some are posted once per office).
 
-**Employers with the most open roles:** Morgan and Morgan (6), Greenberg Traurig (4), Foley Hoag (3), Gunderson Dettmer (3), Jackson Lewis (3), Robinson and Cole (3). 38 postings state pay and 6 state a closing date.
+**Employers with the most open roles:** Morgan and Morgan (6), Greenberg Traurig (4), Foley Hoag (3), Gunderson Dettmer (3), Jackson Lewis (3), Robinson and Cole (3). 38 postings state pay and 7 state a closing date.
 
 **Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/boston-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
 
-## Closing soonest
+## More closing dates
 
 | Closes | Employer | Roles |
 |---|---|---|
@@ -48,7 +53,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [SDL Search Partners](https://www.bellavego.com/firms/sdl-search-partners?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.firm) | [Compliance Manager](https://www.bellavego.com/jobs/sdl-search-partners-compliance-manager-e086574?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.role) | Boston, MA | 5+ yrs |  | Dec 19 | [Apply](https://www.bellavego.com/jobs/sdl-search-partners-compliance-manager-e086574?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.apply) |
 | [Gunderson Dettmer](https://www.bellavego.com/firms/gunderson-dettmer?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.firm) | [Boston - Corporate Public Companies Associate (Mid-Level)](https://www.bellavego.com/jobs/gunderson-dettmer-boston-corporate-public-companies-associate-mid-level-64cecd0?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.role) | Boston, MA | 4+ yrs | $385K-$410K | Dec 18 | [Apply](https://www.bellavego.com/jobs/gunderson-dettmer-boston-corporate-public-companies-associate-mid-level-64cecd0?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.apply) |
 | [State Street](https://www.bellavego.com/firms/state-street?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.firm) | [Investment Services Legal Counsel, VP](https://www.bellavego.com/jobs/state-street-investment-services-legal-counsel-vp-caf56e9?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.role) | Boston, MA | 5+ yrs (est.) | $120K-$203K | Dec 18 | [Apply](https://www.bellavego.com/jobs/state-street-investment-services-legal-counsel-vp-caf56e9?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.apply) |
-| [MassHousing](https://www.bellavego.com/firms/masshousing?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.firm) | [Legal Intern](https://www.bellavego.com/jobs/masshousing-legal-intern-76d0c92?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.role) | Boston, MA | Summer 2027 | $42K-$50K | Dec 18 | [Apply](https://www.bellavego.com/jobs/masshousing-legal-intern-76d0c92?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.apply) |
+| [MassHousing](https://www.bellavego.com/firms/masshousing?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.firm) | [Legal Intern](https://www.bellavego.com/jobs/masshousing-legal-intern-76d0c92?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.role) · **closes Jan 7** | Boston, MA | Summer 2027 | $42K-$50K | Dec 18 | [Apply](https://www.bellavego.com/jobs/masshousing-legal-intern-76d0c92?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.apply) |
 | [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.firm) | [2027 Summer Associate](https://www.bellavego.com/jobs/jackson-lewis-2027-summer-associate-4a9bf59?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.role) | Boston, MA | 2L | $175K | Dec 17 | [Apply](https://www.bellavego.com/jobs/jackson-lewis-2027-summer-associate-4a9bf59?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.apply) |
 | [Hunton](https://www.bellavego.com/firms/hunton/1l-summer?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.firm) | [2027 1L Summer Associate - Boston](https://www.bellavego.com/jobs/hunton-2027-1l-summer-associate-boston-c5777dd?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.role) | Boston, MA | 1L | $235K | Dec 17 | [Apply](https://www.bellavego.com/jobs/hunton-2027-1l-summer-associate-boston-c5777dd?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.apply) |
 | [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.firm) | [Business Immigration Associate (3-4 Years)](https://www.bellavego.com/jobs/fragomen-business-immigration-associate-3-4-years-2a68240?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.role) | Boston, MA | 2+ yrs (est.) | $158K-$198K | Dec 16 | [Apply](https://www.bellavego.com/jobs/fragomen-business-immigration-associate-3-4-years-2a68240?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.apply) |
