@@ -2,17 +2,27 @@
 
 Legal roles in Boston: law firm associates, paralegals, legal assistants and in-house counsel.
 
-**How to open a role**
+**66 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/law/boston?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-search).
 
-1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old. 2 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-trial), card needed, then $17 a month.
-3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
+Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
-**69 open postings from 40 employers on our board** (68 different jobs; some are posted once per office) · updated December 29, 2026, once a day · [search and filter them](https://www.bellavego.com/law/boston?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.search)
+**Newest free jobs**
+
+- [Summer 2027 Internship Program](https://www.bellavego.com/jobs/suffolk-county-district-attorney-summer-2027-internship-program-64b72b0?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-free) · Suffolk County District Attorney · Boston, MA · posted Dec 26
+- [Legal Specialist -](https://www.bellavego.com/jobs/massmutual-legal-specialist-d331318?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-free) · MassMutual · Boston, MA · posted Dec 22
+- [Corporate Legal Real Estate, VP](https://www.bellavego.com/jobs/state-street-corporate-legal-real-estate-vp-6f482f1?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-free) · State Street · Boston, MA · posted Dec 22
+- [Sr. Investment Compliance Analyst](https://www.bellavego.com/jobs/franklin-templeton-sr-investment-compliance-analyst-cc94c6d?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-free) · Franklin Templeton · Boston, MA · posted Dec 22
+- [Boston - Corporate Public Companies Associate (Mid-Level)](https://www.bellavego.com/jobs/gunderson-dettmer-boston-corporate-public-companies-associate-mid-level-64cecd0?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-free) · Gunderson Dettmer · Boston, MA · posted Dec 18
+
+**Members can open 2 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/boston?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-new) or [the titles below](#new-in-the-last-3-days-2). 7-day trial, card needed, then $17 a month.
+
+**Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
+
+**69 open postings from 40 employers on our board** (68 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Morgan and Morgan (6), Greenberg Traurig (4), Foley Hoag (3), Gunderson Dettmer (3), Jackson Lewis (3), Robinson and Cole (3). 38 postings state pay and 6 state a closing date.
 
-Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/boston-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
 
 ## Closing soonest
 
