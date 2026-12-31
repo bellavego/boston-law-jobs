@@ -2,26 +2,26 @@
 
 Legal roles in Boston: law firm associates, paralegals, legal assistants and in-house counsel.
 
-**67 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/boston?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-search).
+**67 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/boston?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-account).** Free account with Google, no card. You need it to apply.
 
-Jump to: [More closing dates](#more-closing-dates)
+**Closing in the next 60 days (7 jobs)**
 
-**Closing in the next 14 days (1 job)**
-
-- **Jan 7** · [Legal Intern](https://www.bellavego.com/jobs/masshousing-legal-intern-76d0c92?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-closing) · MassHousing · Boston, MA
+- **Jan 7** · [Legal Intern](https://www.bellavego.com/jobs/masshousing-legal-intern-76d0c92?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-closing) · MassHousing · Boston, MA · $42K-$50K yearly rate
+- **Feb 5** · [Summer 2027 Internship Program](https://www.bellavego.com/jobs/suffolk-county-district-attorney-summer-2027-internship-program-64b72b0?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-closing) · Suffolk County District Attorney · Boston, MA
+- **Feb 28** · [Compliance Specialist](https://www.bellavego.com/jobs/mfs-investment-management-compliance-specialist-e004f93?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-closing) · MFS Investment Management · Boston, MA · $56K-$81K a year
+- **Feb 28** · [2027 1L + 2028 2L Keith Wetmore Fellowship for Excellence, Diversity, and…](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-keith-wetmore-fellowship-for-excellence-diversity-and-cbc481f?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-closing) · Morrison Foerster · Boston, MA · [1 more at Morrison Foerster](https://www.bellavego.com/firms/morrison-foerster/1l-summer?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.closing-more)
+- **Mar 1** · [2028 Boston Summer Associate](https://www.bellavego.com/jobs/quinn-emanuel-2028-boston-summer-associate-3abab50?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-closing) · Quinn Emanuel · Boston, MA
 - [More closing dates](#more-closing-dates)
 
 **Newest free jobs**
 
-- [Summer 2027 Internship Program](https://www.bellavego.com/jobs/suffolk-county-district-attorney-summer-2027-internship-program-64b72b0?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-free) · Suffolk County District Attorney · Boston, MA · posted Dec 26
 - [Legal Specialist -](https://www.bellavego.com/jobs/massmutual-legal-specialist-d331318?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-free) · MassMutual · Boston, MA · posted Dec 22
-- [Corporate Legal Real Estate, VP](https://www.bellavego.com/jobs/state-street-corporate-legal-real-estate-vp-6f482f1?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-free) · State Street · Boston, MA · posted Dec 22
+- [Corporate Legal Real Estate, VP](https://www.bellavego.com/jobs/state-street-corporate-legal-real-estate-vp-6f482f1?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-free) · State Street · Boston, MA · $110K-$200K a year · posted Dec 22
 - [Sr. Investment Compliance Analyst](https://www.bellavego.com/jobs/franklin-templeton-sr-investment-compliance-analyst-cc94c6d?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-free) · Franklin Templeton · Boston, MA · posted Dec 22
-- [Boston - Corporate Public Companies Associate (Mid-Level)](https://www.bellavego.com/jobs/gunderson-dettmer-boston-corporate-public-companies-associate-mid-level-64cecd0?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-free) · Gunderson Dettmer · Boston, MA · posted Dec 18
-
-**Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/law/boston?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-new). Sign in with Google, no card.
+- [Boston - Corporate Public Companies Associate (Mid-Level)](https://www.bellavego.com/jobs/gunderson-dettmer-boston-corporate-public-companies-associate-mid-level-64cecd0?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-free) · Gunderson Dettmer · Boston, MA · $385K-$410K a year · posted Dec 18
+- [2027 Summer Associate](https://www.bellavego.com/jobs/jackson-lewis-2027-summer-associate-4a9bf59?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.top-free) · Jackson Lewis · Boston, MA · $175K yearly rate · posted Dec 17
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
@@ -29,17 +29,13 @@ Jump to: [More closing dates](#more-closing-dates)
 
 **Employers with the most open roles:** Morgan and Morgan (5), Greenberg Traurig (4), Foley Hoag (3), Gunderson Dettmer (3), Jackson Lewis (3), Robinson and Cole (3). 37 postings state pay and 7 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/boston-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/boston-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
 | Closes | Employer | Roles |
 |---|---|---|
-| Feb 5 | Suffolk County District Attorney | [Summer 2027 Internship Program](https://www.bellavego.com/jobs/suffolk-county-district-attorney-summer-2027-internship-program-64b72b0?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.closing) |
-| Feb 28 | MFS Investment Management | [Compliance Specialist](https://www.bellavego.com/jobs/mfs-investment-management-compliance-specialist-e004f93?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.closing) |
-| Feb 28 | Morrison Foerster | [2027 1L + 2028 2L Keith Wetmore Fellowship for Excellence, Diversity, and…](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-keith-wetmore-fellowship-for-excellence-diversity-and-cbc481f?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.closing)<br>[2027 1L + 2028 2L Summer Associate - Boston](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-summer-associate-boston-29111d2?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.closing) |
 | Mar 1 | Proskauer | [Proskauer Boston 2028 Summer Associate](https://www.bellavego.com/jobs/proskauer-proskauer-boston-2028-summer-associate-2528366?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.closing) |
-| Mar 1 | Quinn Emanuel | [2028 Boston Summer Associate](https://www.bellavego.com/jobs/quinn-emanuel-2028-boston-summer-associate-3abab50?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.closing) |
 
 Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.deadlines).
 
@@ -146,4 +142,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/boston-law-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/boston-law-jobs/issues/new).
