@@ -25,12 +25,6 @@ Legal roles in Boston: law firm associates, paralegals, legal assistants and in-
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
-**68 open postings from 40 employers on our board** (67 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Morgan and Morgan (5), Greenberg Traurig (4), Foley Hoag (3), Gunderson Dettmer (3), Jackson Lewis (3), Robinson and Cole (3). 37 postings state pay and 7 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/boston-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## More closing dates
 
 | Closes | Employer | Roles |
@@ -110,6 +104,14 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.firm) | [Legal Secretary](https://www.bellavego.com/jobs/gordon-rees-legal-secretary-1b47009?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.role) | Boston, MA | Class of 2027 |  | Oct 19 | [Apply](https://www.bellavego.com/jobs/gordon-rees-legal-secretary-1b47009?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.apply) |
 | [Morrison Foerster](https://www.bellavego.com/firms/morrison-foerster/1l-summer?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.firm) | [2027 1L + 2028 2L Keith Wetmore Fellowship for Excellence, Diversity, and Inclusion - Boston](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-keith-wetmore-fellowship-for-excellence-diversity-and-cbc481f?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.role) · **closes Feb 28** | Boston, MA | 1L |  | Oct 1 | [Apply](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-keith-wetmore-fellowship-for-excellence-diversity-and-cbc481f?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.apply) |
 | [Morrison Foerster](https://www.bellavego.com/firms/morrison-foerster/1l-summer?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.firm) | [2027 1L + 2028 2L Summer Associate - Boston](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-summer-associate-boston-29111d2?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.role) · **closes Feb 28** | Boston, MA | 1L |  | Oct 1 | [Apply](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-summer-associate-boston-29111d2?utm_source=github&utm_medium=list&utm_campaign=boston-law-jobs&utm_content=boston-law-jobs.apply) |
+
+## This list in numbers
+
+**68 open postings from 40 employers on our board** (67 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Morgan and Morgan (5), Greenberg Traurig (4), Foley Hoag (3), Gunderson Dettmer (3), Jackson Lewis (3), Robinson and Cole (3). 37 postings state pay and 7 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/boston-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
